@@ -3,20 +3,6 @@
 <head>
   <meta charset="utf-8">
   <title>Kingdom of Embers</title>
-  <meta name="viewport" ...>
-  ...
-</head>
-<body>
-  <h1>EMBER KEEP</h1>
-  <div class="credits">
-    <p>Created by TDAS</p>
-    <p>Independent Game Production</p>
-    <p>An independent gaming experience.</p>
-    <p>Version 1.0</p>
-    <p>© 2026 TDAS. All rights reserved.</p>
-  </div>
-  ...
-</body>
 <meta name="claude:search" content="Ember Keep is a top-down action adventure dungeon crawler for phone and desktop. Slash and dash through monster rooms, collect coins and hearts, earn a boon every fifth room after beating the boss, with music, sound effects, pause and difficulty settings, a gradual 15-room difficulty curve and a three-phase final boss, dodge fire-breathing dragons and beat the Dragon Lord every fifth room. Dark torchlit stone look, with a permanent forge shop, three worlds, archers and treasure chests, similar to roguelike arena games.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap">
@@ -36,9 +22,15 @@ button small{display:block;font-family:system-ui,sans-serif;font-weight:400;font
 button:active{background:#4a3018}
 #pz{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12vmin);right:10px;width:44px;height:44px;padding:0;font-size:16px;border-radius:50%;opacity:.85}
 button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.credits{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 8px);text-align:center;z-index:50;pointer-events:none;color:#e8c27a;font-size:12px;opacity:.8;font-family:system-ui,sans-serif}
+.credits p{margin:2px auto;max-width:none;font-size:12px}
 </style>
 </head>
 <body>
+  <div class="credits">
+  <p>Created by TDAS · Independent Game Production · Version 1.0</p>
+  <p>© 2026 TDAS. All rights reserved.</p>
+</div>
 <canvas id="c"></canvas>
 <button id="pz" aria-label="Pause">II</button>
 <div id="ov"><h1 id="ttl"></h1><p id="msg"></p><div id="bt"></div></div>
